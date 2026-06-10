@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gang Information</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <h1>GANG INFORMATION</h1>
+</header>
+
+<nav>
+
+<div class="logo">
+    <img src="logo.png">
+    <h2>MIO RING 17 JARI JARI BERKARAT</h2>
+</div>
+
+<button onclick="showTab('dashboard')">
+🏠 Dashboard
+</button>
+
+<button onclick="showTab('info')">
+📜 Informasi Gang
+</button>
+
+<button onclick="showTab('join')">
+📝 Recruitment
+</button>
+
+<button onclick="showTab('status')">
+📋 Status Pendaftaran
+</button>
+
+<button onclick="showTab('members')">
+👥 Anggota Gang
+</button>
+
+<button onclick="showTab('announce')">
+📢 Pengumuman
+</button>
+
+<button onclick="adminLogin()">
+🔒 Admin Panel
+</button>
+
+</nav>
+
+<section id="info" class="tab active">
+    <h2>Informasi Gang</h2>
+
+    <div class="card">
+        <h3>Sejarah Gang</h3>
+        <p>
+            Gang ini berdiri sejak tahun 2024 dan berkembang menjadi salah satu
+            kelompok paling disegani di kota.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Wilayah</h3>
+        <p>
+            East Los Santos, Idlewood, Ganton dan sekitarnya.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Aktivitas</h3>
+        <p>
+            Roleplay Gang, Territory Control, Event Internal dan Recruitment.
+        </p>
+    </div>
+</section>
+
+<section id="join" class="tab">
+    <h2>Formulir Pendaftaran</h2>
+
+    <form id="joinForm">
+        <input type="text" id="ucp" placeholder="UCP" required>
+        <input type="text" id="charname" placeholder="Nama Karakter" required>
+        <button type="submit">Kirim</button>
+    </form>
+</section>
+
+<section id="admin" class="tab">
+    <h2>Admin Panel</h2>
+
+    <div id="applications"></div>
+</section>
+
+<section id="members" class="tab">
+
+<h2>Anggota Gang</h2>
+
+<div class="gallery">
+
+<div class="member">
+<img src="images/members/member1.jpg" alt="">
+<h3>Jareem Webbs</h3>
+<p>Rank : OG</p>
+</div>
+
+<div class="member">
+<img src="images/members/member2.jpg" alt="">
+<h3>Jareem Webbs</h3>
+<p>Rank : Shooter</p>
+</div>
+
+<div class="member">
+<img src="images/members/member3.jpg" alt="">
+<h3>Jareem Webbs</h3>
+<p>Rank : Homie</p>
+</div>
+
+<div class="member">
+<img src="images/members/member4.jpg" alt="">
+<h3>Jareem Webbs</h3>
+<p>Rank : Homie</p>
+</div>
+
+<div class="member">
+<img src="images/members/member5.jpg" alt="">
+<h3>Jareem Webbs</h3>
+<p>Rank : Homie</p>
+</div>
+
+<div class="member">
+<img src="images/members/member6.jpg" alt="">
+<h3>Jareem Webbs</h3>
+<p>Rank : Homie</p>
+</div>
+
+<div class="member">
+<img src="images/members/member7.jpg" alt="">
+<h3>Jareem Webbs</h3>
+<p>Rank : Homie</p>
+</div>
+
+<div class="member">
+<img src="images/members/member8.jpg" alt="">
+<h3>Jareem Webbs</h3>
+<p>Rank : Homie</p>
+</div>
+
+<div class="member">
+<img src="images/members/member9.jpg" alt="">
+<h3>Jareem Webbs</h3>
+<p>Rank : Homie</p>
+</div>
+
+<div class="member">
+<img src="images/members/member10.jpg" alt="">
+<h3>Jareem Webbs</h3>
+<p>Rank : Homie</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="status" class="tab">
+    <h2>Status Pendaftaran</h2>
+    <div id="statusList"></div>
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
